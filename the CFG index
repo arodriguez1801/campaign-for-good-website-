@@ -13,11 +13,13 @@
         <h1>
             My campaign for good is about:
         </h1>
-        <dl>
-            <dt><strong>Littering;</strong></dt>
-            <dd>    A mostly careless decision in where trash is thrown without care</dd>
-            <dt>what can you do about this?</dt>
-            <dd>    find any trash, just throw it in a trashcan</dd>
-        </dl>
+        <details>
+                <dl>
+                    <summary><dt><strong>Littering;</strong></dt></summary>
+                    <dd>    A mostly careless decision in where trash is thrown without care</dd>
+                    <summary><dt>what can you do about this?</dt></summary>
+                    <dd>    find any trash, just throw it in a trashcan</dd>
+                </dl>
+        </details>
     </body>
 </html>
